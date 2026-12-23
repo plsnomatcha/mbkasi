@@ -116,3 +116,4 @@ html:not(.fbdark) #phone #mwrap,html:not(.fbdark) #phone #mwrap *,html:not(.fbda
 #phone #note .nn{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;line-clamp:1;overflow:hidden}#phone #note .nn.four{-webkit-line-clamp:3;line-clamp:3;margin:0}#phone #note .nt>span:not(.eq){min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#phone #note .na{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 #phone #note .nn.two{-webkit-line-clamp:2;line-clamp:2;margin:0}
 #phone #note#note *{color:inherit!important;-webkit-text-fill-color:currentColor!important;-webkit-text-stroke-color:currentColor!important;opacity:1!important}
+#phone{max-width:none!important}
