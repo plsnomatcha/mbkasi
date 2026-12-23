@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+    namespace 'app.mb'
+    compileSdk 35
+    defaultConfig { applicationId 'app.mb'; minSdk 29; targetSdk 34; versionCode 1; versionName '1.0' }
+}
